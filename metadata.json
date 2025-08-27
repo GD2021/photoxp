@@ -1,0 +1,6 @@
+{
+  "name": "Pixshop - 批量图片处理器",
+  "description": "一个强大且易于使用的批量图片处理工具。通过实时预览，一次性调整、旋转、填充和转换多张图片。",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
